@@ -15,6 +15,9 @@ export default function Breadcrumbs({
 }) {
   return (
     <nav aria-label="Breadcrumb" className="mb-6 block">
+      {/* //Is there any toggling here? No. Because there are no boolean checks or state conditions passed into clsx, there is nothing to toggle.
+
+Why use clsx here anyway? It is being used simply to join lusitana.className and the Tailwind string together cleanly without using string concatenation or backticks. */}
       <ol className={clsx(lusitana.className, 'flex text-xl md:text-2xl')}>
         {breadcrumbs.map((breadcrumb, index) => (
           <li
