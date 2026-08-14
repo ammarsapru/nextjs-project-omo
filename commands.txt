@@ -1,0 +1,14 @@
+# 1. (Optional) Install pnpm globally if you don't have it yet
+npm install -g pnpm
+
+# 2. Create the Next.js starter project using pnpm
+npx create-next-app@latest nextjs-dashboard --example "https://github.com/vercel/next-learn/tree/main/dashboard/starter-example" --use-pnpm
+
+# 3. Navigate into the project directory
+cd nextjs-dashboard
+
+# 4. Install project dependencies
+pnpm i
+
+# 5. Start the development server
+pnpm dev
